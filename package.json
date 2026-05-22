@@ -1,0 +1,15 @@
+{
+  "name": "agentic-waypoint-jobtracker",
+  "version": "1.0.0",
+  "description": "Agentic job application pipeline tracker with Waypoint Memory integration and analytics",
+  "main": "pipeline.js",
+  "scripts": {
+    "stats": "node -e \"const p = require('./pipeline'); console.log(p.getStats());\"",
+    "funnel": "node -e \"const p = require('./pipeline'); console.log(p.getFunnel());\"",
+    "list": "node -e \"const p = require('./pipeline'); console.log(p.listApplications());\""
+  },
+  "keywords": ["job-hunting", "waypoint-memory", "mcp", "pipeline", "agentic"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

@@ -1,0 +1,20 @@
+{
+  "projects": {
+    "job_hunting": {
+      "project_id": null,
+      "buckets": {
+        "tasks": null,
+        "applied": null,
+        "interviewing": null,
+        "rejected": null,
+        "done": null,
+        "offer_made": null
+      }
+    },
+    "personal": {
+      "project_id": null
+    }
+  },
+  "labels": {},
+  "agent_instructions": "Add any instructions here that your agent should know about. This text is read by the agent on every session.\n\nExamples:\n- Define what your labels mean and when to use them (e.g., consulting vs direct employers, seniority levels)\n- Describe local market dynamics the agent should consider\n- Specify any preferences for how applications are handled\n\nWork location labels: every application must be tagged with a work location label (remote, hybrid, or unknown). Tag as unknown if the work location is not mentioned in the posting. After an interview reveals the work arrangement, update the label. For hybrid roles, include the number of office days per week in the task description."
+}
